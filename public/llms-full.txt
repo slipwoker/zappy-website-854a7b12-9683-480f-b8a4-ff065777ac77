@@ -2,13 +2,13 @@
 
 A sausage shop focused on selling quality sausage products. The business appears to be a food retail establishment specializing in sausages and related meat products.
 
-Source: https://-854a7b12.zappy5.app
+Source: https://example.com
 
 ---
 
 ## טעמים של נקניקיות איכותיות — נקניקו
 
-URL: https://-854a7b12.zappy5.app
+URL: https://example.com
 Description: גלו עולם של נקניקיות משובחות ב&#39;נקניקו&#39; – חנות בשרים ייחודית עם מוצרים טריים, טעמים עשירים ואיכות ללא פשרות. התחילו לקנות עכשיו והפכו כל ארוחה לחגיגה!
 
 טעמים של נקניקיות איכותיות — נקניקו
@@ -461,7 +461,7 @@ Description: גלו עולם של נקניקיות משובחות ב&#39;נקנ�
 
 ## מדיניות פרטיות
 
-URL: https://-854a7b12.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -708,7 +708,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-854a7b12.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -964,7 +964,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-854a7b12.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
