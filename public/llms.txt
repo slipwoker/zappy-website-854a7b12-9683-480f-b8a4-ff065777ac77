@@ -1,0 +1,54 @@
+# נקניקו — Generative Engine Optimization Map
+
+> A sausage shop focused on selling quality sausage products. The business appears to be a food retail establishment specializing in sausages and related meat products.
+
+---
+
+## Pages
+
+### בית
+https://-854a7b12.zappy5.app
+גלו עולם של נקניקיות משובחות ב&#39;נקניקו&#39; – חנות בשרים ייחודית עם מוצרים טריים, טעמים עשירים ואיכות ללא פשרות. התחילו לקנות עכשיו והפכו כל ארוחה לחגיגה!
+
+## Legal & Policy
+
+### Privacy Policy
+https://-854a7b12.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-854a7b12.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-854a7b12.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About נקניקו
+A sausage shop focused on selling quality sausage products. The business appears to be a food retail establishment specializing in sausages and related meat products.
+
+## Target Audience
+- חובבי אוכל אורבניים
+- משפחות בטיולים
+- מקצוענים צעירים
+
+## Industry
+Food & Beverage
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-854a7b12.zappy5.app/sitemap.xml
+- Robots: https://-854a7b12.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-854a7b12.zappy5.app/llms-full.txt
